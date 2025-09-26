@@ -1,0 +1,113 @@
+/* Menu grid */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* smaller cards */
+  gap: 15px;
+  margin: 20px 0;
+}
+
+/* Each card */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s;
+  max-width: 200px;   /*  shrink card width */
+  margin: auto;       /* center cards */
+}
+
+/* Card images */
+.card img {
+  width: 100%;           /* make it fit the card */
+  height: 150px;         /* fixed height */
+  object-fit: cover;     /* crop nicely instead of stretching */
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+
+/* Card body */
+.card-body {
+  padding: 10px;
+}
+
+.card-body h3 {
+  font-size: 1rem;    /* smaller title */
+  margin: 5px 0;
+}
+
+.card-body p {
+  font-size: 0.9rem;  /* smaller text */
+}
+
+.card-body .price {
+  font-weight: bold;
+  color: #d35400;
+  font-size: 0.95rem;
+}
+/* Normal card style */
+.card {
+  width: 220px;                 /* control size */
+  margin: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: scale(1.05);      /* zoom a bit */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2); /* stronger shadow */
+}
+.menu-nav {
+  text-align: center;       /* centers inline elements like <a> */
+  margin: 20px 0;           /* some space above and below */
+}
+
+.menu-nav a {
+  display: inline-block;    /* keeps links side by side */
+  margin: 0 15px;           /* spacing between links */
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.menu-nav a:hover {
+  background: #d35400;   /* highlight on hover */
+  color: white;
+}
+/* Navigation bar */
+nav {
+  background-color: #d35400;   /* orange theme (you can change) */
+  padding: 15px 0;
+  text-align: center;
+}
+
+/* Navigation links */
+nav a {
+  color: white;                /* link color */
+  text-decoration: none;
+  margin: 0 20px;              /* spacing between links */
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s, border-bottom 0.3s;
+  padding-bottom: 5px;
+}
+
+/* Hover effect */
+nav a:hover {
+  color: #ffeaa7;              /* lighter color on hover */
+  border-bottom: 2px solid #ffeaa7; /* underline effect */
+}
+
+/* Active page link */
+nav a.active {
+  border-bottom: 3px solid white;  /* highlight active link */
+}
